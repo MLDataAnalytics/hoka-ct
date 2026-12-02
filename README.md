@@ -1,6 +1,6 @@
 # HOKA-CT
 
-Official PyTorch implementation for **Learning Anatomy-Grounded CT Vision-Language Representations with Organ-Hierarchical Report Knowledge** (CT-RATE data preparation, two-stage pretraining, and evaluation).
+Official PyTorch implementation for [**Learning Anatomy-Grounded CT Vision-Language Representations with Organ-Hierarchical Report Knowledge**](https://arxiv.org/abs/2607.10953v1) (CT-RATE data preparation, two-stage pretraining, and evaluation).
 
 ## 1. Environment Setup
 
